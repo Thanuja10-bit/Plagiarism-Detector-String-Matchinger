@@ -1,0 +1,24 @@
+import re
+
+def normalize(text):
+    """
+    Clean and normalize text for plagiarism detection
+    """
+
+    # 1. convert to lowercase
+    text = text.lower()
+
+    # 2. remove special characters (keep only letters + numbers + spaces)
+    text = re.sub(r'[^a-z0-9\s]', ' ', text)
+
+    # 3. remove extra spaces
+    text = re.sub(r'\s+', ' ', text).strip()
+
+    return text
+
+
+def tokenize(text):
+    """
+    Convert cleaned text into words
+    """
+    return text.split()

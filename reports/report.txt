@@ -1,0 +1,6 @@
+PLAGIARISM DETECTION REPORT
+========================================
+Jaccard Similarity Score: 50.00%
+TF-IDF Similarity Score: 54.86%
+KMP Matches: [0]
+Rabin-Karp Matches: [0]

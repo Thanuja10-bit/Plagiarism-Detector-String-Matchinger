@@ -1,0 +1,8 @@
+PLAGIARISM REPORT
+========================
+
+LSH Candidates: ['doc1', 'student']
+Similarity Score: 33.33%
+Final Score: 33.33%
+
+Status: Medium Similarity
